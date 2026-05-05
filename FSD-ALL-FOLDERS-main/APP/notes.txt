@@ -1,0 +1,50 @@
+1: npx create-react-app day1
+
+step 1: pen vs code
+step 2 : npx create-react-app <appname> 
+         press enter and wait till scaffolding get done
+step 3: at terminal type cd <appname>
+step 4: npm start
+step 5: make changes in function app() in app.js folder in src folder
+step 6: erase everything in return and write your msg using h1 or h2
+// Note: if we want anything to show on browser we have to write it under return .
+
+For git push
+1: git init
+2:git add .<filename>Step 1. Open terminal In VSCode
+
+Step 2. write
+
+nox create-react-app <appname>
+
+press enter and wait till scaffolding get done
+
+step 3. at terminal type cd <appname>
+
+step 4. type npm start
+
+tep 5. Make changes in function App() in app.js folder in src folder
+
+ep 6.erase everything in return() and type your meassage using h1 or h2 tags
+
+For Git Push
+
+1. git Init
+
+2.git add. (git add <file name>)
+
+3.git status(gives details of all staged unstaged files)
+
+4.git commit -m "Initial Commit"
+3:git status(check status)
+
+2: npx create vite@latest
+
+
+
+
+git push:----=>
+git status
+git add.
+git commit -m "New Project added"
+git status

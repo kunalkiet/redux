@@ -1,0 +1,26 @@
+body{
+    background-color: rgb(114, 105, 93);
+}
+
+#btn{
+    background-color: rgb(243, 230, 204);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(221, 28, 28);
+    border-radius: 80cap;
+
+}
+#htn{
+    color: rgb(223, 226, 221);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    
+
+}
+#div1{
+    background-color: rgb(14, 15, 15);
+    color: brown;
+}
+#in1{
+    color: rgb(5, 5, 133);
+    background-color: rgb(243, 238, 239);
+
+}

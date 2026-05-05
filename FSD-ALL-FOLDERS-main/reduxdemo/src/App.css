@@ -1,0 +1,143 @@
+.todo-app {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 32px 18px;
+  background: #f6f8fb;
+}
+
+.todo-panel {
+  width: min(560px, 100%);
+  padding: 28px;
+  border: 1px solid #e4e8f0;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 18px 45px rgba(23, 31, 56, 0.08);
+  text-align: left;
+}
+
+.todo-header p {
+  margin: 0 0 6px;
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.todo-header h1 {
+  margin: 0 0 22px;
+  color: #111827;
+  font-size: 34px;
+  line-height: 1.1;
+}
+
+.todo-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid #d7deea;
+  border-radius: 6px;
+  color: #111827;
+  background: #fbfcff;
+  font: inherit;
+}
+
+.todo-form input:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+.todo-form button,
+.delete-btn {
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+.todo-form button {
+  padding: 0 18px;
+  color: #ffffff;
+  background: #2563eb;
+}
+
+.todo-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.todo-item,
+.empty-message {
+  padding: 12px;
+  border: 1px solid #e6ebf3;
+  border-radius: 6px;
+  background: #fbfcff;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.todo-item label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  color: #273244;
+}
+
+.todo-item span {
+  overflow-wrap: anywhere;
+}
+
+.todo-item input {
+  width: 18px;
+  height: 18px;
+  accent-color: #2563eb;
+}
+
+.completed {
+  color: #8a94a6;
+  text-decoration: line-through;
+}
+
+.delete-btn {
+  padding: 8px 10px;
+  color: #dc2626;
+  background: #fee2e2;
+}
+
+.empty-message {
+  color: #6b7280;
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  .todo-panel {
+    padding: 22px;
+  }
+
+  .todo-form,
+  .todo-item {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .todo-form button,
+  .delete-btn {
+    min-height: 42px;
+  }
+}

@@ -1,0 +1,49 @@
+#counter{
+    color: rgb(1, 1, 15);
+    background-color: rgb(254, 254, 254);
+    border-color: brown;
+    border-radius: 70cap;
+    border-color: rgb(255, 127, 127);
+    margin-left: 1cap;
+    margin-right: 1cap;
+
+}
+#count{
+    color: rgb(35, 69, 218);
+}
+#chngcolorbtn{
+    background-color: rgb(111, 186, 127);
+    margin-top: 2cap;
+
+}
+#inc{
+    background-color: bisque;
+    color: black;
+    border-radius: 50%;
+    border-color: rgb(19, 19, 19);
+    cursor: pointer;
+    transition:background-color 0.4s;
+    margin-right: 1cap;
+}
+#inc:hover{
+    background-color: rgb(21, 143, 74);
+}
+#dec{
+    background-color: bisque;
+    color: black;
+    border-radius: 50%;
+    border-color: rgb(4, 2, 8);
+    cursor: pointer;
+    transition:background-color 0.4s;
+    margin-right: 1cap;
+}
+#dec:hover{
+    background-color: rgb(132, 170, 149);
+}
+#reset{
+    cursor: pointer;
+    transition:background-color 0.4s;
+}
+#reset:hover{
+    background-color: rgb(216, 23, 59);
+}
